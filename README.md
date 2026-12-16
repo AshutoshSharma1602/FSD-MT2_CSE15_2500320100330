@@ -32,3 +32,6 @@ Repository: `FSD-MT2_CSE15_2500320100330`
 - `GET /api/orders` - Retrieve all orders
 - `GET /api/orders/:id` - Retrieve order by ID
 - `PUT /api/orders/:id/status` - Update order status (`Shipped` or `Delivered`)
+
+## Project Development
+This project uses Node.js and Express.js to implement REST APIs for product and order management.
